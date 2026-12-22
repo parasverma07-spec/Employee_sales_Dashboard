@@ -34,6 +34,16 @@ The objective is to transform raw employee sales data into meaningful informatio
 \- Interactive Region slicer
 \- Business insights based on sales data
 
+**Key Insights**
+1. Highest Sales Region: West generated ₹1,08,000 in total sales, making it the highest-performing region.
+2. Lowest Sales Region: East generated ₹53,000 in total sales, making it the lowest-performing region.
+3. Top Sales Employee: Karan achieved the highest individual sales of ₹60,000.
+4. Lowest Sales Employee: Rohit recorded the lowest individual sales of ₹25,000.
+5. Overall Sales: The organization generated total sales of ₹3,20,000 across 8 employees.
+6. Average Sales: Average sales per employee were ₹40,000.
+
+**Conclusion**
+The analysis highlights differences in sales performance across employees and regions. The interactive dashboard makes it easier to compare results, identify performance gaps, and monitor sales using different regional filters.
+
 ## Dashboard Preview
-![Employee Sales Dashboard]
-(Dashboard_Preview.png)
+![Employee Sales Dashboard](Dashboard_Preview.png)
